@@ -152,3 +152,10 @@ h3 { font-size: 1.55rem; font-weight: 700; }
   html { scroll-behavior: auto; }
   .btn { transition: none; }
 }
+
+/* Prix (carte réelle du 08/12) */
+.carte-bloc b { display: flex; justify-content: space-between; gap: 1rem; align-items: baseline; }
+.carte-bloc b i { font-style: normal; font-family: var(--titre); font-weight: 700; font-size: 1.3rem; color: var(--feu); white-space: nowrap; }
+.carte-h3-suite { margin-top: 2rem; }
+.carte-large { grid-column: 1 / -1; grid-template-columns: 30% 1fr; }
+@media (max-width: 600px) { .carte-large { grid-template-columns: 1fr; } }
